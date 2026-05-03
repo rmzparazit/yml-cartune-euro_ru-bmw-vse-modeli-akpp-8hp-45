@@ -1,0 +1,836 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<yml_catalog date="2026-05-04 01:06">
+  <shop>
+    <name>cartune-euro.ru</name>
+    <company>cartune-euro.ru</company>
+    <url>https://cartune-euro.ru/</url>
+    <currencies>
+      <currency id="RUB" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="1017700219">АКПП 8HP-45 для BMW</category>
+    </categories>
+    <offers>
+      <offer id="313928961527276479964350270722265149418" available="true" type="vendor.model">
+        <name>АКПП 8HP-45 BMW 3 2014 F30 N47D20C c доставкой</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e51e0/</url>
+        <price>29999.00</price>
+        <oldprice>32998.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1017700219</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/86/0006_86_248.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/86/0006_86_249.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/86/0006_86_250.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/86/0006_86_251.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/86/0006_86_252.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>8HP-45 3 2014 F30 N47D20C 24008615605</model>
+        <description>Контрактная автоматическая коробка передач 8HP-45 для BMW 3 серии F30 2014 года с дизельным двигателем N47D20C. Пробег 204037 км, артикул 24008615605. В наличии на складе</description>
+        <sales_notes>Пробег 204037 км, артикул 24008615605, в наличии</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 8HP-45</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">F30</param>
+        <param name="Двигатель">N47D20C</param>
+        <param name="Год">2014</param>
+        <param name="Номер по производителю">24008615605</param>
+        <param name="Кросс-номера">24009487556</param>
+        <param name="Пробег">204037 км</param>
+        <param name="ID товара">110304</param>
+      </offer>
+      <offer id="119361739474626553142235952495925294800" available="true" type="vendor.model">
+        <name>АКПП 8HP-45 BMW 3 F30 N47D20C 24008615605 с гарантией</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e51e0/</url>
+        <price>29999.00</price>
+        <oldprice>32998.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1017700219</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/86/0006_86_248.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/86/0006_86_249.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/86/0006_86_250.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/86/0006_86_251.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/86/0006_86_252.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>8HP-45 3 2014 F30 N47D20C 24008615605</model>
+        <description>Оригинальная контрактная АКПП BMW 8HP-45 для модели 3 F30 с двигателем N47D20C. Номер производителя 24008615605, кросс-номер 24009487556. Пробег 204037 км.</description>
+        <sales_notes>Пробег 204037 км, артикул 24008615605, в наличии</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 8HP-45</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">F30</param>
+        <param name="Двигатель">N47D20C</param>
+        <param name="Год">2014</param>
+        <param name="Номер по производителю">24008615605</param>
+        <param name="Кросс-номера">24009487556</param>
+        <param name="Пробег">204037 км</param>
+        <param name="ID товара">110304</param>
+      </offer>
+      <offer id="317121580219448423621942311511825777395" available="true" type="vendor.model">
+        <name>АКПП 8HP-45 BMW 3 2014 F30 24008615605 заказать</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e51e0/</url>
+        <price>29999.00</price>
+        <oldprice>32998.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1017700219</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/86/0006_86_248.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/86/0006_86_249.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/86/0006_86_250.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/86/0006_86_251.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/86/0006_86_252.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>8HP-45 3 2014 F30 N47D20C 24008615605</model>
+        <description>Контрактная коробка передач 8HP-45 от BMW 3 серии 2014 года выпуска (F30). Двигатель N47D20C. Артикул 24008615605. Пробег 204037 км. Гарантия качества.</description>
+        <sales_notes>Пробег 204037 км, артикул 24008615605, в наличии</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 8HP-45</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">F30</param>
+        <param name="Двигатель">N47D20C</param>
+        <param name="Год">2014</param>
+        <param name="Номер по производителю">24008615605</param>
+        <param name="Кросс-номера">24009487556</param>
+        <param name="Пробег">204037 км</param>
+        <param name="ID товара">110304</param>
+      </offer>
+      <offer id="52593671328484330927702934718221540792" available="true" type="vendor.model">
+        <name>АКПП 8HP-45 BMW 3 F30 N47D20C 2014 купить</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e51e0/</url>
+        <price>29999.00</price>
+        <oldprice>32998.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1017700219</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/86/0006_86_248.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/86/0006_86_249.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/86/0006_86_250.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/86/0006_86_251.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/86/0006_86_252.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>8HP-45 3 2014 F30 N47D20C 24008615605</model>
+        <description>Автоматическая коробка передач 8HP-45, снятая с BMW 3 F30 2014 года. Двигатель N47D20C. Номер 24008615605. Пробег 204037 км. Доставка по Москве и РФ.</description>
+        <sales_notes>Пробег 204037 км, артикул 24008615605, в наличии</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 8HP-45</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">F30</param>
+        <param name="Двигатель">N47D20C</param>
+        <param name="Год">2014</param>
+        <param name="Номер по производителю">24008615605</param>
+        <param name="Кросс-номера">24009487556</param>
+        <param name="Пробег">204037 км</param>
+        <param name="ID товара">110304</param>
+      </offer>
+      <offer id="122026297057355362328768598375521928196" available="true" type="vendor.model">
+        <name>АКПП 8HP-45 BMW 3 2013 F30 N47D20C c доставкой</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e15a7/</url>
+        <price>31999.00</price>
+        <oldprice>35198.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1017700219</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/41/0008_41_490.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/41/0008_41_491.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/41/0008_41_492.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/41/0008_41_493.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/41/0008_41_494.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>8HP-45 3 2013 F30 N47D20C 24007633695</model>
+        <description>Контрактная автоматическая коробка передач 8HP-45 для BMW 3 серии F30 с дизельным двигателем N47D20C. Оригинальный пробег 152334 км, подтвержденный аукционным листом</description>
+        <sales_notes>Пробег 152334 км, аукционный лист из Японии</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 8HP-45</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">F30</param>
+        <param name="Двигатель">N47D20C</param>
+        <param name="Год">2013</param>
+        <param name="Номер по производителю">24007633695</param>
+        <param name="Пробег">152334 км</param>
+      </offer>
+      <offer id="111906565045714740916897017491758748838" available="true" type="vendor.model">
+        <name>АКПП 8HP-45 BMW 3 2013 F30 N47D20C с гарантией</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e15a7/</url>
+        <price>31999.00</price>
+        <oldprice>35198.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1017700219</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/41/0008_41_490.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/41/0008_41_491.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/41/0008_41_492.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/41/0008_41_493.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/41/0008_41_494.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>8HP-45 3 2013 F30 N47D20C 24007633695</model>
+        <description>Оригинальная контрактная АКПП 8HP-45 от BMW 3 (F30) 2013 года. Двигатель N47D20C. Пробег 152334 км. В наличии на складе в Москве. Гарантия качества.</description>
+        <sales_notes>Пробег 152334 км, аукционный лист из Японии</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 8HP-45</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">F30</param>
+        <param name="Двигатель">N47D20C</param>
+        <param name="Год">2013</param>
+        <param name="Номер по производителю">24007633695</param>
+        <param name="Пробег">152334 км</param>
+      </offer>
+      <offer id="282751016421048051512276480785576937650" available="true" type="vendor.model">
+        <name>АКПП 8HP-45 BMW 3 2013 F30 N47D20C заказать</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e15a7/</url>
+        <price>31999.00</price>
+        <oldprice>35198.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1017700219</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/41/0008_41_490.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/41/0008_41_491.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/41/0008_41_492.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/41/0008_41_493.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/41/0008_41_494.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>8HP-45 3 2013 F30 N47D20C 24007633695</model>
+        <description>Контрактная АКПП 8HP-45 для BMW 3 F30 с двигателем N47D20C. Пробег 152334 км. Есть аукционный лист. Номер 24007633695. Доставка по РФ.</description>
+        <sales_notes>Пробег 152334 км, аукционный лист из Японии</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 8HP-45</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">F30</param>
+        <param name="Двигатель">N47D20C</param>
+        <param name="Год">2013</param>
+        <param name="Номер по производителю">24007633695</param>
+        <param name="Пробег">152334 км</param>
+      </offer>
+      <offer id="155650648766045510046049258837895197060" available="true" type="vendor.model">
+        <name>АКПП 8HP-45 BMW 3 2013 F30 N47D20C купить</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e15a7/</url>
+        <price>31999.00</price>
+        <oldprice>35198.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1017700219</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/41/0008_41_490.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/41/0008_41_491.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/41/0008_41_492.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/41/0008_41_493.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/41/0008_41_494.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>8HP-45 3 2013 F30 N47D20C 24007633695</model>
+        <description>Автоматическая коробка передач 8HP-45 контрактная для BMW 3 серии F30 2013 года. Двигатель N47D20C. Пробег 152334 км. Подтверждение пробега аукционным листом.</description>
+        <sales_notes>Пробег 152334 км, аукционный лист из Японии</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 8HP-45</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">F30</param>
+        <param name="Двигатель">N47D20C</param>
+        <param name="Год">2013</param>
+        <param name="Номер по производителю">24007633695</param>
+        <param name="Пробег">152334 км</param>
+      </offer>
+      <offer id="312862165030206648321362468327323425597" available="true" type="vendor.model">
+        <name>АКПП 8HP-45 BMW 3 2012 F30 N47D20C 24007633695 c</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e2016/</url>
+        <price>31999.00</price>
+        <oldprice>35198.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1017700219</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/11/0008_11_374.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/11/0008_11_375.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/11/0008_11_376.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/11/0008_11_377.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/11/0008_11_378.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>8HP-45 3 2012 F30 N47D20C 24007633695</model>
+        <description>Контрактная АКПП 8HP-45 для BMW 3 F30 с пробегом 183550 км. Оригинальный номер 24007633695. В наличии в Москве.</description>
+        <sales_notes>Пробег 183550 км, аукционный лист, доставка по РФ</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 8HP-45</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">F30</param>
+        <param name="Двигатель">N47D20C</param>
+        <param name="Год">2012</param>
+        <param name="Номер по производителю">24007633695</param>
+        <param name="Кросс-номера">24007642245</param>
+        <param name="Пробег">183550 км</param>
+      </offer>
+      <offer id="16005633935816324939968630258096049639" available="true" type="vendor.model">
+        <name>АКПП 8HP-45 BMW 3 2012 F30 N47D20C 24007633695</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e2016/</url>
+        <price>31999.00</price>
+        <oldprice>35198.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1017700219</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/11/0008_11_374.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/11/0008_11_375.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/11/0008_11_376.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/11/0008_11_377.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/11/0008_11_378.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>8HP-45 3 2012 F30 N47D20C 24007633695</model>
+        <description>Автоматическая коробка передач 8HP-45 для BMW 3 серии F30. Пробег 183550 км. Есть аукционный лист.</description>
+        <sales_notes>Пробег 183550 км, аукционный лист, доставка по РФ</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 8HP-45</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">F30</param>
+        <param name="Двигатель">N47D20C</param>
+        <param name="Год">2012</param>
+        <param name="Номер по производителю">24007633695</param>
+        <param name="Кросс-номера">24007642245</param>
+        <param name="Пробег">183550 км</param>
+      </offer>
+      <offer id="72092117651090722901149274862870594758" available="true" type="vendor.model">
+        <name>АКПП 8HP-45 BMW 3 2012 F30 N47D20C 24007633695 заказать</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e2016/</url>
+        <price>31999.00</price>
+        <oldprice>35198.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1017700219</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/11/0008_11_374.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/11/0008_11_375.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/11/0008_11_376.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/11/0008_11_377.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/11/0008_11_378.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>8HP-45 3 2012 F30 N47D20C 24007633695</model>
+        <description>Контрактная АКПП 8HP-45 от BMW 3 2012 года. Двигатель N47D20C. Номер 24007633695. Доставка по РФ.</description>
+        <sales_notes>Пробег 183550 км, аукционный лист, доставка по РФ</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 8HP-45</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">F30</param>
+        <param name="Двигатель">N47D20C</param>
+        <param name="Год">2012</param>
+        <param name="Номер по производителю">24007633695</param>
+        <param name="Кросс-номера">24007642245</param>
+        <param name="Пробег">183550 км</param>
+      </offer>
+      <offer id="276071539950423971920530955389224657726" available="true" type="vendor.model">
+        <name>АКПП 8HP-45 BMW 3 2012 F30 N47D20C 24007633695 купить</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e2016/</url>
+        <price>31999.00</price>
+        <oldprice>35198.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1017700219</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/11/0008_11_374.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/11/0008_11_375.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/11/0008_11_376.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/11/0008_11_377.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/11/0008_11_378.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>8HP-45 3 2012 F30 N47D20C 24007633695</model>
+        <description>Б/у АКПП 8HP-45 для BMW 3 F30. Пробег 183550 км. Оригинал. Гарантия. Звоните!</description>
+        <sales_notes>Пробег 183550 км, аукционный лист, доставка по РФ</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 8HP-45</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">F30</param>
+        <param name="Двигатель">N47D20C</param>
+        <param name="Год">2012</param>
+        <param name="Номер по производителю">24007633695</param>
+        <param name="Кросс-номера">24007642245</param>
+        <param name="Пробег">183550 км</param>
+      </offer>
+      <offer id="316194355009867340455508629096849360408" available="true" type="vendor.model">
+        <name>АКПП 8HP-45 BMW 3 2013 F34 N20B20B 24008616001 c</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e3404/</url>
+        <price>34999.00</price>
+        <oldprice>38498.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1017700219</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_641.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_642.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_643.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_644.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_645.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>8HP-45 3 2013 F34 N20B20B 24008616001</model>
+        <description>Контрактная АКПП 8HP-45 для BMW 3 F34 2013. Оригинальный пробег 130146 км. В наличии в Москве. Гарантия.</description>
+        <sales_notes>Пробег 130146 км, аукционный лист, гарантия</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 8HP-45</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">F34</param>
+        <param name="Двигатель">N20B20B</param>
+        <param name="Год">2013</param>
+        <param name="Номер по производителю">24008616001</param>
+        <param name="Пробег">130146 км</param>
+      </offer>
+      <offer id="22114368454192016172892287612002565845" available="true" type="vendor.model">
+        <name>АКПП 8HP-45 BMW 3 2013 F34 N20B20B 24008616001</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e3404/</url>
+        <price>34999.00</price>
+        <oldprice>38498.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1017700219</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_641.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_642.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_643.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_644.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_645.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>8HP-45 3 2013 F34 N20B20B 24008616001</model>
+        <description>АКПП 8HP-45 с аукционным листом из Японии. Подходит на BMW 3 F34 2013. Доставка по РФ.</description>
+        <sales_notes>Пробег 130146 км, аукционный лист, гарантия</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 8HP-45</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">F34</param>
+        <param name="Двигатель">N20B20B</param>
+        <param name="Год">2013</param>
+        <param name="Номер по производителю">24008616001</param>
+        <param name="Пробег">130146 км</param>
+      </offer>
+      <offer id="249905491030547737513172395477723284105" available="true" type="vendor.model">
+        <name>АКПП 8HP-45 BMW 3 2013 F34 N20B20B 24008616001 заказать</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e3404/</url>
+        <price>34999.00</price>
+        <oldprice>38498.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1017700219</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_641.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_642.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_643.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_644.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_645.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>8HP-45 3 2013 F34 N20B20B 24008616001</model>
+        <description>Контрактная АКПП 8HP-45 для BMW 3 F34. Двигатель N20B20B. Пробег 130146 км. Гарантия 1 месяц.</description>
+        <sales_notes>Пробег 130146 км, аукционный лист, гарантия</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 8HP-45</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">F34</param>
+        <param name="Двигатель">N20B20B</param>
+        <param name="Год">2013</param>
+        <param name="Номер по производителю">24008616001</param>
+        <param name="Пробег">130146 км</param>
+      </offer>
+      <offer id="35410358736041740619580912041748256293" available="true" type="vendor.model">
+        <name>АКПП 8HP-45 BMW 3 2013 F34 N20B20B 24008616001 купить</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e3404/</url>
+        <price>34999.00</price>
+        <oldprice>38498.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1017700219</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_641.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_642.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_643.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_644.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_645.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>8HP-45 3 2013 F34 N20B20B 24008616001</model>
+        <description>АКПП 8HP-45 от BMW 3 2013. Кузов F34. Номер 24008616001. В наличии. Звоните.</description>
+        <sales_notes>Пробег 130146 км, аукционный лист, гарантия</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 8HP-45</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">F34</param>
+        <param name="Двигатель">N20B20B</param>
+        <param name="Год">2013</param>
+        <param name="Номер по производителю">24008616001</param>
+        <param name="Пробег">130146 км</param>
+      </offer>
+      <offer id="85010329898564348419426293141381202772" available="true" type="vendor.model">
+        <name>АКПП 8HP-45 BMW 6 2011 F13 N55B30A 24007640092 c</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dc686/</url>
+        <price>49999.00</price>
+        <oldprice>54998.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1017700219</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_410.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_411.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_412.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_413.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_414.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>8HP-45 6 2011 F13 N55B30A 24007640092</model>
+        <description>Контрактная автоматическая коробка передач 8HP-45 для BMW 6 серии (F13) 2011 года с двигателем N55B30A. Оригинальный пробег 122 772 км, подтвержденный аукционным листом</description>
+        <sales_notes>Оригинальный пробег 122772 км, аукционный лист</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 8HP-45</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">F13</param>
+        <param name="Двигатель">N55B30A</param>
+        <param name="Год">2011</param>
+        <param name="Номер по производителю">24007640092</param>
+        <param name="Кросс-номера">24007643186</param>
+        <param name="Пробег">122772 км</param>
+      </offer>
+      <offer id="262057701731407552913033175915899844260" available="true" type="vendor.model">
+        <name>АКПП 8HP-45 BMW 6 2011 F13 N55B30A 24007640092</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dc686/</url>
+        <price>49999.00</price>
+        <oldprice>54998.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1017700219</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_410.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_411.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_412.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_413.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_414.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>8HP-45 6 2011 F13 N55B30A 24007640092</model>
+        <description>Контрактная АКПП 8HP-45 для BMW 6 (F13) 2011, двигатель N55B30A. Пробег 122 772 км, аукционный лист. Номер 24007640092. Гарантия качества, доставка по РФ.</description>
+        <sales_notes>Оригинальный пробег 122772 км, аукционный лист</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 8HP-45</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">F13</param>
+        <param name="Двигатель">N55B30A</param>
+        <param name="Год">2011</param>
+        <param name="Номер по производителю">24007640092</param>
+        <param name="Кросс-номера">24007643186</param>
+        <param name="Пробег">122772 км</param>
+      </offer>
+      <offer id="332816959030855216380350825121890063365" available="true" type="vendor.model">
+        <name>АКПП 8HP-45 BMW 6 2011 F13 N55B30A 24007640092 заказать</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dc686/</url>
+        <price>49999.00</price>
+        <oldprice>54998.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1017700219</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_410.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_411.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_412.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_413.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_414.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>8HP-45 6 2011 F13 N55B30A 24007640092</model>
+        <description>Оригинальная контрактная АКПП 8HP-45 для BMW 6 (F13) 2011 года. Пробег 122 772 км, аукционный лист. Номер 24007640092. В наличии в Москве, возможна отправка.</description>
+        <sales_notes>Оригинальный пробег 122772 км, аукционный лист</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 8HP-45</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">F13</param>
+        <param name="Двигатель">N55B30A</param>
+        <param name="Год">2011</param>
+        <param name="Номер по производителю">24007640092</param>
+        <param name="Кросс-номера">24007643186</param>
+        <param name="Пробег">122772 км</param>
+      </offer>
+      <offer id="6820774207878098442500343504777468623" available="true" type="vendor.model">
+        <name>АКПП 8HP-45 BMW 6 2011 F13 N55B30A 24007640092 купить</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dc686/</url>
+        <price>49999.00</price>
+        <oldprice>54998.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1017700219</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_410.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_411.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_412.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_413.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_414.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>8HP-45 6 2011 F13 N55B30A 24007640092</model>
+        <description>Контрактная АКПП 8HP-45 для BMW 6 (F13) 2011, N55B30A. Пробег 122 772 км, аукционный лист. Номер 24007640092. Быстрая доставка, гарантия.</description>
+        <sales_notes>Оригинальный пробег 122772 км, аукционный лист</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 8HP-45</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">F13</param>
+        <param name="Двигатель">N55B30A</param>
+        <param name="Год">2011</param>
+        <param name="Номер по производителю">24007640092</param>
+        <param name="Кросс-номера">24007643186</param>
+        <param name="Пробег">122772 км</param>
+      </offer>
+      <offer id="148606664421844481545315796288868476012" available="true" type="vendor.model">
+        <name>АКПП 8HP-45 BMW 6 2014 F06 N55B30A 24008681474 c</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0daf18/</url>
+        <price>53999.00</price>
+        <oldprice>59398.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1017700219</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/03/0011_03_831.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/03/0011_03_832.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/03/0011_03_833.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/03/0011_03_834.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/03/0011_03_835.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>8HP-45 6 2014 F06 N55B30A 24008681474</model>
+        <description>Контрактная АКПП 8HP-45 для BMW 6 F06 2014 с оригинальным пробегом 123606 км. В наличии в Москве. Гарантия.</description>
+        <sales_notes>Пробег 123606 км, аукционный лист, доставка по РФ</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 8HP-45</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">F06</param>
+        <param name="Двигатель">N55B30A</param>
+        <param name="Год">2014</param>
+        <param name="Номер по производителю">24008681474</param>
+        <param name="Кросс-номера">24009487554</param>
+        <param name="Пробег">123606 км</param>
+      </offer>
+      <offer id="101711706298440300132547182580813590413" available="true" type="vendor.model">
+        <name>АКПП 8HP-45 BMW 6 2014 F06 N55B30A 24008681474</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0daf18/</url>
+        <price>53999.00</price>
+        <oldprice>59398.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1017700219</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/03/0011_03_831.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/03/0011_03_832.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/03/0011_03_833.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/03/0011_03_834.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/03/0011_03_835.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>8HP-45 6 2014 F06 N55B30A 24008681474</model>
+        <description>Оригинальная АКПП 8HP-45 с аукционным листом из Японии. Пробег 123606 км. Подходит на BMW 6 F06 2014.</description>
+        <sales_notes>Пробег 123606 км, аукционный лист, доставка по РФ</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 8HP-45</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">F06</param>
+        <param name="Двигатель">N55B30A</param>
+        <param name="Год">2014</param>
+        <param name="Номер по производителю">24008681474</param>
+        <param name="Кросс-номера">24009487554</param>
+        <param name="Пробег">123606 км</param>
+      </offer>
+      <offer id="134132198316990988041813308573915866207" available="true" type="vendor.model">
+        <name>АКПП 8HP-45 BMW 6 2014 F06 N55B30A 24008681474 заказать</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0daf18/</url>
+        <price>53999.00</price>
+        <oldprice>59398.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1017700219</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/03/0011_03_831.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/03/0011_03_832.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/03/0011_03_833.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/03/0011_03_834.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/03/0011_03_835.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>8HP-45 6 2014 F06 N55B30A 24008681474</model>
+        <description>Контрактная коробка передач 8HP-45 для BMW 6 F06 2014. Номер 24008681474. Доставка по РФ.</description>
+        <sales_notes>Пробег 123606 км, аукционный лист, доставка по РФ</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 8HP-45</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">F06</param>
+        <param name="Двигатель">N55B30A</param>
+        <param name="Год">2014</param>
+        <param name="Номер по производителю">24008681474</param>
+        <param name="Кросс-номера">24009487554</param>
+        <param name="Пробег">123606 км</param>
+      </offer>
+      <offer id="123763250707061426250205953387289052309" available="true" type="vendor.model">
+        <name>АКПП 8HP-45 BMW 6 2014 F06 N55B30A 24008681474 купить</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0daf18/</url>
+        <price>53999.00</price>
+        <oldprice>59398.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1017700219</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/03/0011_03_831.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/03/0011_03_832.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/03/0011_03_833.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/03/0011_03_834.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/03/0011_03_835.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>8HP-45 6 2014 F06 N55B30A 24008681474</model>
+        <description>Б/у АКПП 8HP-45 от BMW 6 2014 F06 N55B30A. Пробег 123606 км. Есть аукционный лист.</description>
+        <sales_notes>Пробег 123606 км, аукционный лист, доставка по РФ</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 8HP-45</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">F06</param>
+        <param name="Двигатель">N55B30A</param>
+        <param name="Год">2014</param>
+        <param name="Номер по производителю">24008681474</param>
+        <param name="Кросс-номера">24009487554</param>
+        <param name="Пробег">123606 км</param>
+      </offer>
+    </offers>
+    <collections>
+      <collection id="1017700219">
+        <url>https://cartune-euro.ru/bmw/vse-modeli/akpp-8hp-45/</url>
+        <name>АКПП 8HP-45 для BMW</name>
+        <description>Автоматическая коробка передач 8HP-45 для BMW</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/86/0006_86_248.jpg</picture>
+      </collection>
+      <collection id="col_313928961527276479964350270722265149418">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e51e0/</url>
+        <name>АКПП 8HP-45 BMW 3 2014 F30 N47D20C c доставкой</name>
+        <description>Контрактная автоматическая коробка передач 8HP-45 для BMW 3 серии F30 2014 года</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/86/0006_86_248.jpg</picture>
+      </collection>
+      <collection id="col_119361739474626553142235952495925294800">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e51e0/</url>
+        <name>АКПП 8HP-45 BMW 3 F30 N47D20C 24008615605 с гарантией</name>
+        <description>Оригинальная контрактная АКПП BMW 8HP-45 для модели 3 F30 с двигателем N47D20C.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/86/0006_86_248.jpg</picture>
+      </collection>
+      <collection id="col_317121580219448423621942311511825777395">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e51e0/</url>
+        <name>АКПП 8HP-45 BMW 3 2014 F30 24008615605 заказать</name>
+        <description>Контрактная коробка передач 8HP-45 от BMW 3 серии 2014 года выпуска (F30).</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/86/0006_86_248.jpg</picture>
+      </collection>
+      <collection id="col_52593671328484330927702934718221540792">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e51e0/</url>
+        <name>АКПП 8HP-45 BMW 3 F30 N47D20C 2014 купить</name>
+        <description>Автоматическая коробка передач 8HP-45, снятая с BMW 3 F30 2014 года.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/86/0006_86_248.jpg</picture>
+      </collection>
+      <collection id="col_122026297057355362328768598375521928196">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e15a7/</url>
+        <name>АКПП 8HP-45 BMW 3 2013 F30 N47D20C c доставкой</name>
+        <description>Контрактная автоматическая коробка передач 8HP-45 для BMW 3 серии F30</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/41/0008_41_490.jpg</picture>
+      </collection>
+      <collection id="col_111906565045714740916897017491758748838">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e15a7/</url>
+        <name>АКПП 8HP-45 BMW 3 2013 F30 N47D20C с гарантией</name>
+        <description>Оригинальная контрактная АКПП 8HP-45 от BMW 3 (F30) 2013 года. Двигатель N47D20C.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/41/0008_41_490.jpg</picture>
+      </collection>
+      <collection id="col_282751016421048051512276480785576937650">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e15a7/</url>
+        <name>АКПП 8HP-45 BMW 3 2013 F30 N47D20C заказать</name>
+        <description>Контрактная АКПП 8HP-45 для BMW 3 F30 с двигателем N47D20C. Пробег 152334 км.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/41/0008_41_490.jpg</picture>
+      </collection>
+      <collection id="col_155650648766045510046049258837895197060">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e15a7/</url>
+        <name>АКПП 8HP-45 BMW 3 2013 F30 N47D20C купить</name>
+        <description>Автоматическая коробка передач 8HP-45 контрактная для BMW 3 серии F30 2013 года.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/41/0008_41_490.jpg</picture>
+      </collection>
+      <collection id="col_312862165030206648321362468327323425597">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e2016/</url>
+        <name>АКПП 8HP-45 BMW 3 2012 F30 N47D20C 24007633695 c</name>
+        <description>Контрактная АКПП 8HP-45 для BMW 3 F30 с пробегом 183550 км.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/11/0008_11_374.jpg</picture>
+      </collection>
+      <collection id="col_16005633935816324939968630258096049639">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e2016/</url>
+        <name>АКПП 8HP-45 BMW 3 2012 F30 N47D20C 24007633695</name>
+        <description>Автоматическая коробка передач 8HP-45 для BMW 3 серии F30. Пробег 183550 км.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/11/0008_11_374.jpg</picture>
+      </collection>
+      <collection id="col_72092117651090722901149274862870594758">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e2016/</url>
+        <name>АКПП 8HP-45 BMW 3 2012 F30 N47D20C 24007633695 заказать</name>
+        <description>Контрактная АКПП 8HP-45 от BMW 3 2012 года. Двигатель N47D20C. Номер 24007633695.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/11/0008_11_374.jpg</picture>
+      </collection>
+      <collection id="col_276071539950423971920530955389224657726">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e2016/</url>
+        <name>АКПП 8HP-45 BMW 3 2012 F30 N47D20C 24007633695 купить</name>
+        <description>Б/у АКПП 8HP-45 для BMW 3 F30. Пробег 183550 км. Оригинал. Гарантия. Звоните!</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/11/0008_11_374.jpg</picture>
+      </collection>
+      <collection id="col_316194355009867340455508629096849360408">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e3404/</url>
+        <name>АКПП 8HP-45 BMW 3 2013 F34 N20B20B 24008616001 c</name>
+        <description>Контрактная АКПП 8HP-45 для BMW 3 F34 2013. Оригинальный пробег 130146 км.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_641.jpg</picture>
+      </collection>
+      <collection id="col_22114368454192016172892287612002565845">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e3404/</url>
+        <name>АКПП 8HP-45 BMW 3 2013 F34 N20B20B 24008616001</name>
+        <description>АКПП 8HP-45 с аукционным листом из Японии. Подходит на BMW 3 F34 2013.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_641.jpg</picture>
+      </collection>
+      <collection id="col_249905491030547737513172395477723284105">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e3404/</url>
+        <name>АКПП 8HP-45 BMW 3 2013 F34 N20B20B 24008616001 заказать</name>
+        <description>Контрактная АКПП 8HP-45 для BMW 3 F34. Двигатель N20B20B. Пробег 130146 км.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_641.jpg</picture>
+      </collection>
+      <collection id="col_35410358736041740619580912041748256293">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e3404/</url>
+        <name>АКПП 8HP-45 BMW 3 2013 F34 N20B20B 24008616001 купить</name>
+        <description>АКПП 8HP-45 от BMW 3 2013. Кузов F34. Номер 24008616001. В наличии. Звоните.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/60/0007_60_641.jpg</picture>
+      </collection>
+      <collection id="col_85010329898564348419426293141381202772">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dc686/</url>
+        <name>АКПП 8HP-45 BMW 6 2011 F13 N55B30A 24007640092 c</name>
+        <description>Контрактная автоматическая коробка передач 8HP-45 для BMW 6 серии (F13) 2011</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_410.jpg</picture>
+      </collection>
+      <collection id="col_262057701731407552913033175915899844260">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dc686/</url>
+        <name>АКПП 8HP-45 BMW 6 2011 F13 N55B30A 24007640092</name>
+        <description>Контрактная АКПП 8HP-45 для BMW 6 (F13) 2011, двигатель N55B30A.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_410.jpg</picture>
+      </collection>
+      <collection id="col_332816959030855216380350825121890063365">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dc686/</url>
+        <name>АКПП 8HP-45 BMW 6 2011 F13 N55B30A 24007640092 заказать</name>
+        <description>Оригинальная контрактная АКПП 8HP-45 для BMW 6 (F13) 2011 года.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_410.jpg</picture>
+      </collection>
+      <collection id="col_6820774207878098442500343504777468623">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dc686/</url>
+        <name>АКПП 8HP-45 BMW 6 2011 F13 N55B30A 24007640092 купить</name>
+        <description>Контрактная АКПП 8HP-45 для BMW 6 (F13) 2011, N55B30A.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/44/0010_44_410.jpg</picture>
+      </collection>
+      <collection id="col_148606664421844481545315796288868476012">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0daf18/</url>
+        <name>АКПП 8HP-45 BMW 6 2014 F06 N55B30A 24008681474 c</name>
+        <description>Контрактная АКПП 8HP-45 для BMW 6 F06 2014 с оригинальным пробегом 123606 км.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/03/0011_03_831.jpg</picture>
+      </collection>
+      <collection id="col_101711706298440300132547182580813590413">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0daf18/</url>
+        <name>АКПП 8HP-45 BMW 6 2014 F06 N55B30A 24008681474</name>
+        <description>Оригинальная АКПП 8HP-45 с аукционным листом из Японии. Пробег 123606 км.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/03/0011_03_831.jpg</picture>
+      </collection>
+      <collection id="col_134132198316990988041813308573915866207">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0daf18/</url>
+        <name>АКПП 8HP-45 BMW 6 2014 F06 N55B30A 24008681474 заказать</name>
+        <description>Контрактная коробка передач 8HP-45 для BMW 6 F06 2014. Номер 24008681474.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/03/0011_03_831.jpg</picture>
+      </collection>
+      <collection id="col_123763250707061426250205953387289052309">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0daf18/</url>
+        <name>АКПП 8HP-45 BMW 6 2014 F06 N55B30A 24008681474 купить</name>
+        <description>Б/у АКПП 8HP-45 от BMW 6 2014 F06 N55B30A. Пробег 123606 км.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/03/0011_03_831.jpg</picture>
+      </collection>
+    </collections>
+  </shop>
+</yml_catalog>
